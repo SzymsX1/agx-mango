@@ -20,9 +20,9 @@ F4:: Reload
 F5:: {
     StatusText("Selecting Mode")
     Sleep(500)
-    StatusText("Selecting Invasion")
+    StatusText("Selecting Story")
     Sleep(500)
-    StatusText("Selecting Mage Castle")
+    StatusText("Selecting Raid")
     Sleep(500)
-    StatusText("Selecting Hard Difficulty")
+    StatusText("Selecting Dimensional Trial")
 }
